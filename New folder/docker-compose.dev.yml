@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  real-estate-backend-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: real-estate-backend-dev
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=development
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - ./logs:/app/logs
+    restart: unless-stopped
+    networks:
+      - real-estate-network-dev
+    command: npm run dev
+
+  # Optional: Redis for development
+  # redis-dev:
+  #   image: redis:7-alpine
+  #   container_name: real-estate-redis-dev
+  #   ports:
+  #     - "6379:6379"
+  #   networks:
+  #     - real-estate-network-dev
+
+networks:
+  real-estate-network-dev:
+    driver: bridge

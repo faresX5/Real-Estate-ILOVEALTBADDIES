@@ -1,0 +1,35 @@
+# Server Configuration
+PORT=3000
+NODE_ENV=development
+
+# Firebase Configuration (Firestore only - مجاني)
+# Project created: real-estate-backend-49b82
+FIREBASE_PROJECT_ID=real-estate-backend-49b82
+FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCr1tQaemU3hdlo\nfS+5JnsYF5xbmU8NhS3kFUD/bMA/m6vka4Lxg6itqoL57sQBga7bBBnyZWoGZOz2\nvUaXI+WB0nbRljyHSIfW9QtPgv/bu9cTILI3bnSrePx2SD2QU87Wq6woPabTGk9f\n2xNmFlFaMQTGI1qg8SZVsK6XBdcrmkTaCmR1puZuwILoAWLLbvxddpkD5gKDoIux\nJdTCjGM4pnHKBQgFDahIhucxq+f8CIN5OTK6jz157ww67G7yEBz7o/pCpHMRSUjg\n8TXm3yrQDQqNkjjt5MD31ysCqaraw2CeO0r1kzvhVxyd/HSAlF99GAb9Y23huouV\nvuWUc0OzAgMBAAECggEAGh9q7WmHjeS+/lzwOSfUlP7bNKuTh8fOsvqDf9udmtiE\nouawfcbuM2m/8SnEdJbX05CwjG0GrK6BaChcR6lb1Zv+lxxNME2s5Ncp9IOYIg8m\nAiY5dtFyUrJDmDb225l5+0rBaE6oV+A139RogwpH12ZV8PRlQyErGuIPRdh2njiH\njv/mxRlxKjj0/LJhwMGXwwZs8sa5j+EAKDuULo51MRx5ez2Lvp2D7qhC1iMWbEig\nrXiGzR1mJ2VdRYR7gb4frdIvkMU6vhTpFg8zKuZzSfEF3Q8JZuEHE1XGjBZUFlkh\nTtRSdYerZMgZcl63320r90Hpi5oe+9Q8fy55nfZuoQKBgQDWy+Z1LTHduToGV3iR\n6TtewOnIm3iUSKfzkx8sZJ/6TVbVbmybNQkE+61G3uc5OsrVfyGAU1uAIe45ZfhU\nn2GckrHrVrloEeq3C6qKL5vBPStK1zOjF91l+ORwuX7xNsziUEQi5trcWjvJx3aR\nQigvTV9OGIik16ksqx2EKhoHEwKBgQDMzWfmpAjmiu15Ga3RmpM5UI4ZfCps1xLs\nL92PVxxO9e6KEv8Q7PQAzCLo9WN1N6T+Xw/kLQxMduOEj+Yem7whe84jjmEBoum+\numvTLWQeL5lof++lXwNlLdrWkk7chIBvh9qk6VWQJRh/8WRYMo3u+AEGoHQFw2vF\noutUK8ZE4QKBgHyqaT53Fasfdzr5B6SAHpI3Gzjwa0J9DOWE7SHh4SvwOUa0yVon\npO18eSxZ8Q+5PMI/AB2vw7qRdudfdIsA2jF6vsLdWcy6IWVN4xRC335/VyIf1vuA\nvWIS29tE/hVX/gAYIAO1wy8DPBI3r2xNXm9d08PK33v1I14mjoIHwYV7AoGAVj2E\nrBWU/eewmhcbH7FUn4TxYX/sqYpjmHuLc8m9zO44tYHMUIdHNHLBnJGAgSKeYtMK\n8Q2bKTPDGNYzk94GeZ8VrdlNtg+xGDSOJQ3vI9rtYZjGBEAfQOLvTP2tIaTWJKDz\njBAJjLpiN7YhiBY5uFBMtkqosKia4E17hSUtx2ECgYBJPdI2Hxt0R37wYrdyfCDG\n/k5wkWw88uH9MFBrMX3tO0ye1JUSiibtfI805QCcpLWmSJVTHiOS26KJWAIm8qNo\nMpPdGyEGD26Z89AnImgN4IxvrF1qn3IS7ywzJVWO2ksyapKFTpQEPlEbN6o6PA0D\nqOoxAigbCSL674DNqrmPdA==\n-----END PRIVATE KEY-----\n"
+FIREBASE_CLIENT_EMAIL=firebase-adminsdk-fbsvc@real-estate-backend-49b82.iam.gserviceaccount.com
+# Note: No FIREBASE_STORAGE_BUCKET - using Cloudinary for images (free tier)
+
+# Cloudinary Configuration (مجاني حتى 25GB)
+# Using Cloudinary instead of Firebase Storage to keep costs down
+CLOUDINARY_CLOUD_NAME=dqlwjf2fa
+CLOUDINARY_API_KEY=925587441188513
+CLOUDINARY_API_SECRET=oLnUM0XCG301uhFIqvRS6ugl3xE
+
+# DeepSeek AI Configuration
+DEEPSEEK_API_KEY=sk-422e664e7e7a4540a79fbdeb71f4d7ef
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+
+# JWT Configuration
+JWT_SECRET=your-super-secret-jwt-key
+JWT_EXPIRES_IN=24h
+
+# Rate Limiting
+RATE_LIMIT_WINDOW_MS=900000
+RATE_LIMIT_MAX=100
+
+# Image Processing
+MAX_IMAGE_SIZE=5242880
+IMAGE_QUALITY=80
+
+# Logging Level
+LOG_LEVEL=info
